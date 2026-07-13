@@ -47,6 +47,30 @@ CodeAlpha_HotelReservationSystem
 - Data Management
 - Console-based Application Development
 
+ ## 📸 Screenshots
+
+### View Available Rooms
+
+![View Available Rooms](screenshots/view-rooms.png)
+
+---
+
+### Search Rooms
+
+![Search Rooms](screenshots/search.png)
+
+---
+
+### Book Room
+
+![Book Room](screenshots/booking.png)
+
+---
+
+### Reservation Details
+
+![Reservation Details](screenshots/txt.png)
+
 ## 👩‍💻 Author
 **C V Keerthigha**
 
